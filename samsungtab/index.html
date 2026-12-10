@@ -1,0 +1,2255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samsung Galaxy Tab Repairs | Smart Tech</title>
+    <meta name="description" content="Browse repair options for Samsung Galaxy tablets at Smart Tech. Find your Galaxy Tab model to see available services.">
+    <link rel="canonical" href="https://techsmartrepair.co.uk/samsungtab/">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="/css/style.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #FF138B;
+            /* Bright pink */
+            --secondary-color: #c10f6b;
+            /* Darker pink */
+            --light-pink: #ffebf6;
+            /* Light pink background */
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        .iphone-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 5rem 0 4rem;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iphone-header::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        .iphone-header::after {
+            content: "";
+            position: absolute;
+            bottom: -80px;
+            left: -30px;
+            width: 250px;
+            height: 250px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        /* Product Card Styles */
+        .iphone-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            margin-bottom: 2rem;
+            overflow: hidden;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .iphone-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 19, 139, 0.15);
+        }
+
+        .iphone-img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            padding: 1rem;
+            background-color: var(--light-color);
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #e0127d, #a00d5a);
+        }
+
+        /* Repair Detail Page Styles */
+        .repair-section {
+            background-color: #fff;
+            padding: 40px 0;
+            border-radius: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .repair-header {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .repair-header h2 {
+            color: #333;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .repair-header h3 {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .repair-card {
+            background: var(--light-pink);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+            margin-top: 10px;
+        }
+
+        .repair-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 19, 139, 0.15);
+        }
+
+        .repair-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        .repair-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .spec-item {
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            text-align: center;
+            border-bottom: 1px solid var(--primary-color);
+        }
+
+        .spec-value {
+            color: #333;
+            font-weight: 500;
+        }
+
+        .highlight-card {
+            border: 2px solid var(--secondary-color);
+            position: relative;
+            background-color: var(--light-pink);
+        }
+
+        .highlight-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            box-shadow: 0 2px 8px rgba(255, 19, 139, 0.3);
+        }
+
+        /* Back Button */
+        .back-btn {
+            margin-bottom: 30px;
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Additional Services Styles */
+        .additional-services {
+            margin-top: 50px;
+            padding: 30px 0;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 19, 139, 0.1);
+        }
+
+        .service-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .service-price {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .service-icon {
+            margin-right: 10px;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .btn-add-to-cart {
+            background: #c10f6b;
+            color: white;
+            border: 1px solid var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-add-to-cart:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Booking Modal Styles */
+        .booking-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1050;
+            overflow-y: auto;
+        }
+
+        .booking-modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(255, 19, 139, 0.3);
+            max-width: 600px;
+            width: 90%;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .modal-header {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .form-control {
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            padding: 10px 15px;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.25rem rgba(255, 19, 139, 0.25);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #e0127d, #a00d5a);
+            transform: translateY(-2px);
+        }
+
+        .booking-summary {
+            background-color: var(--light-pink);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .summary-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .summary-item {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .summary-label {
+            font-weight: 600;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .iphone-header {
+                padding: 4rem 0 3rem;
+            }
+
+            .iphone-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .iphone-img {
+                height: 150px;
+            }
+
+            .repair-card {
+                margin-bottom: 10px;
+            }
+
+            .booking-modal-content {
+                margin: 10% auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar placeholder -->
+    <div id="navbar-container"></div>
+
+    <!-- Main Content Area -->
+    <div id="main-content" class="container">
+        <!-- Content will be dynamically loaded here -->
+    </div>
+
+    <!-- Footer placeholder -->
+    <div id="footer-container"></div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="booking-modal">
+        <div class="booking-modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-header">
+                <h3 class="modal-title">Book Your Repair</h3>
+            </div>
+            <div class="booking-summary">
+                <h5 class="summary-title">Repair Summary</h5>
+                <div class="summary-item">
+                    <span class="summary-label">Device:</span>
+                    <span id="modalDevice">iPhone 15 Pro Max</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Repair Plan:</span>
+                    <span id="modalPlan">Premium High quality parts</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Price:</span>
+                    <span id="modalPrice">£279.00</span>
+                </div>
+            </div>
+              <form id="bookingForm" action="https://formsubmit.co/smarttechchislehurst@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Samsung Tab Repair Booking">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="#">
+                <div class="row g-2">
+                    <div class="col-md-6">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col-md-6">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="date" class="form-label">Appointment Date & Time</label>
+                            <input type="datetime-local" class="form-control" id="date" name="date" required>
+                        </div>
+
+                        <div class="">
+                            <label for="time" class="form-label">Preferred Store</label>
+                            <select class="form-control" id="time" name="time" required>
+                                <option value="" class="fw-bold">SELECT A STORE</option>
+                                <option value="46 Sidcup High Street, DA14 6EH">46 Sidcup High Street, DA14 6EH</option>
+                                <option value="158 Eltham High Street, SE9 1BJ">158 Eltham High Street, SE9 1BJ</option>
+                                <option value="21 Park, Road BR7 5AY">21 Park, Road BR7 5AY</option>
+                                <option value="96A Broadway, Bexleyheath DA6 7DE">96A Broadway, Bexleyheath DA6 7DE
+                                </option>
+                                <option value="11 Swanley high street BR8 8AE">11 Swanley high street BR8 8AE
+                                </option>
+                                <option value="4, Rice Parade, Fairway, Petts Wood, Orpington BR5 1EQ">4, Rice Parade, Fairway,
+                                    Petts Wood, Orpington BR5 1EQ </option>
+                                <option value="407 footscrey road new Eltham SE9 3UL">407 footscrey road new
+                                    Eltham SE9 3UL</option>
+                                <option value="40 bexley village DA5 1AH">40 bexley village DA5
+                                    1AH</option>
+                                <option value="44 Bellegrove Rd, Welling DA16 3PY">44 Bellegrove Rd, Welling DA16 3PY</option>
+                            </select>
+                        </div>
+                   
+                        <input type="hidden" id="hiddenDevice" name="device">
+                        <input type="hidden" id="hiddenPlan" name="plan">
+                        <input type="hidden" id="hiddenPrice" name="price">
+                        <button type="submit" class="submit-btn">Book Now</button>
+            </form>
+        </div>
+    </div>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/js/script.js"></script>
+
+    <!-- Main Application Script -->
+    <script>
+        // iPhone product data with 24 models and 3 repair options for each
+        const iphones = {
+            'samsung-galaxy-tab-s7': {
+                title: 'Samsung Galaxy Tab S7',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4TQEXDBEzVHq-VjCPBu2xk-Je3xXh1RwUDAWvOPoZMg&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£70.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£80',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£200',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen',
+                        price: '£200',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£70',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£70',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£30',
+                        icon: 'bi-hdd'
+                    },
+                  
+
+                ]
+            },
+
+'samsung-tab-a11-plus': {
+                title: 'Samsung Tab A11 Plus',
+                image: '/Images/A11%2B.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£45',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£70',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£45',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£40',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£60',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£25',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'samsung-tab-a11': {
+                title: 'Samsung Tab A11',
+                image: '/Images/tab%20a11.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£40.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£40',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£40',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£45',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£50',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£60',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£25',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'samsung-tab-a9-plus': {
+                title: 'Samsung Tab A9 Plus',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16go_V-N1rkgr9FKcIl7t7silvCyy97qkU58bS7JfZQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£40.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£40',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£60',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£40',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£45',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£60',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£60',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£25',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'samsung-tab-a9': {
+                title: 'Samsung Tab A9',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Ks9gdUgMNuoOT3lETnunk4MaPe6uzUTMQ8yeiP9DNw&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£35.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£35',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£40',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£55',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£60',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£25',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-galaxy-tab-a8': {
+                title: 'Samsung Galaxy Tab A8',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8w30vpNforWpfhKgGGpJU2tkw6_LKGBBbqCX5N8kvvw&s=10',
+                options: [  
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£70',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£40',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'samsung-tab-a7': {
+                title: 'Samsung Tab A7',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1uZzjDNkn6dhpC6L686hWWXZ-H-n0BrYC9AVwdFJlmQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£60.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£50',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£80.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£80',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£60',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£40',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£65',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£60',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£25',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-galaxy-tab-a7-lite': {
+                title: 'Samsung Galaxy Tab A7 Lite',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDmY1nlT2T8oT6MaSI4camrZh7RtBcYbcGfFsV9Txx5A&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£40',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£60',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£30',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-tab-a6-2019': {
+                title: 'SAMSUNG TAB A6 2019',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKb5D3CbiMF04jFsFyApasb0rWkLFVs9lmwRWRmdOPRw&s=10',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£70',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£20',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-tab-a6-t285': {
+                title: 'SAMSUNG TAB A6 T285',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRolZ1QbVi3qnp0tMvV2sYVBSoQkFtG0yHBjBNCkLMoZA&s=10',
+                options: [
+    
+                    {
+                        name: 'Charging Ports ',
+                        price: '£40.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£30',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£40',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£20',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-tab-a6-t295': {
+                title: 'SAMSUNG TAB A6 T295',
+                image: 'data:image/jpeg;base64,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',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£40',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£60',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£20',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'samsung-tab-a6-t585': {
+                title: 'SAMSUNG TAB A6 T585',
+                image: 'https://nadia.apnadeveloper.com/wp-content/uploads/2023/07/tab-s4.png',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£45',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£45',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£20',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+          
+            'samsung-tab-a6-2019': {
+                title: 'SAMSUNG TAB A6 2019',
+                image: 'https://nadia.apnadeveloper.com/wp-content/uploads/2023/07/tab-s7-11-LTE.png',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£45.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£70',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£45',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£20',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            
+
+  'fire-hd10-5thgen-2015': {
+                title: ' Fire HD 10	5th Gen 2015',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+'fire-hd10-7thgen-2017': {
+                title: ' Fire HD 10	7th Gen 2017',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+'fire-hd10-9thgen-2019': {
+                title: ' Fire HD 10	9th Gen 2019',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£50',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+'fire-hd10-11thgen-2021': {
+                title: ' Fire HD 10	11th Gen 2021',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£55',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+'fire-hd10plus-11thgen-2021': {
+                title: ' Fire HD 10 Plus 11th Gen 2021',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£60',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+'fire-hd10-13thgen-2023': {
+                title: ' Fire HD 10	13th Gen 2023',
+                image: '/Images/kindle.webp',
+                options: [
+                    {
+                        name: 'Charging Ports ',
+                        price: '£30.00',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                           
+                        }
+                    },
+                    {
+                        name: 'Battery Replacment',
+                        price: '£35',
+                        specs: {
+                            'Repair Type': 'High Quality parts',
+                            'Quality': 'Qualified technicians',
+                            'Warranty': 'Repair in 30 minutes',
+                            
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£65.00',
+                        specs: {
+                            'Repair Type': 'High quality parts',
+                            
+                            'Warranty': '3 Years warranty',
+                            'Repair Time': ' Repair in 30 minutes'
+                        }
+                    }
+                ],
+                additionalServices: [
+                    {
+                        title: 'Genuine Screen Screen',
+                        price: '£65',
+                        icon: 'bi-display'
+                    },
+                    {
+                        title: 'Charging Port',
+                        price: '£30',
+                        icon: 'bi-lightning-charge'
+                    },
+                    {
+                        title: 'Audio',
+                        price: '£--',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£--',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£--',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£50',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+
+        };
+
+       
+        // Show homepage with all iPhones
+        function showHomePage() {
+            document.title = "samsung Tab Repairs | Smart Tech";
+            // window.history.pushState({}, '', '/');
+
+            const mainContent = document.getElementById('main-content');
+            mainContent.innerHTML = `
+                <!-- Header -->
+                <header class="iphone-header text-center">
+                    <div class="container position-relative">
+                        <h1 class="display-4 fw-bold mb-3">Samsung Tab Repairs</h1>
+                        <p class="lead mb-0">Expert repairs for all Samsung Tab models</p>
+                    </div>
+                </header>
+
+                <!-- Product Grid -->
+                <main class="container mb-5">
+                    <div class="row">
+                        ${Object.entries(iphones).map(([id, product]) => `
+                            <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+                                <div class="iphone-card h-100">
+                                    <img loading="lazy" decoding="async" src="${product.image}" class="iphone-img" alt="${product.title}">
+                                    <div class="card-body text-center">
+                                        <h3 class="h6 mb-3"">${product.title}</h3>
+                                        <div class="d-grid">
+                                            <button class="btn btn-primary" onclick="showProductDetail('${id}')">View Options</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </main>
+            `;
+
+            // Animate cards on scroll
+            animateCards();
+        }
+
+        // Show product detail page
+        function showProductDetail(productId) {
+            const product = iphones[productId];
+            if (!product) return;
+
+            document.title = `${product.title} Repairs | Smart Tech`;
+            window.history.pushState({}, '', `#${productId}`);
+
+            const mainContent = document.getElementById('main-content');
+            mainContent.innerHTML = `
+                <button class="back-btn" onclick="showHomePage()">
+                    <i class="fas fa-arrow-left me-2"></i>Back to All iPhones
+                </button>
+                
+                <div class="repair-section">
+                    <div class="repair-header">
+                       
+                        <h3 class="fw-bold">${product.title}</h3>
+                          <h3>Repairing Details</h3>
+
+                    </div>
+                    
+                    <div class="row g-4 justify-content-center">
+                        <!-- Specifications Column 
+                        <div class="col-md-3">
+                            <div class="repair-card border-0" style="background-color: #ffffff; box-shadow: none;">
+                                <div class="repair-title pt-1">
+                                    <p class="fw-bold" style="color:var(--primary-color);"> <br>High quality parts</p>
+                                </div>
+
+                                ${Object.keys(product.options[0].specs).map(spec => `
+                                    <div class="spec-item">
+                                        <div class="spec-value fw-bold">${spec}</div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>-->
+                        
+                        <!-- Product Options -->
+                        ${product.options.map((option, index) => `
+                            <div class="col-md-4">
+                                <div class="repair-card ${index === 2 ? 'highlight-card' : ''}" 
+                                    style="background-color: ${index === 2 ? 'var(--light-pink)' : '#ffffff'};">
+                                    ${index === 2 ? '<div class="highlight-badge">Popular</div>' : ''}
+                                    <div class="repair-title">${option.name}</div>
+                                    <div class="repair-price">${option.price}</div>
+                                    
+                                    ${Object.values(option.specs).map(value => `
+                                        <div class="spec-item">
+                                            <div class="spec-value">${value}</div>
+                                        </div>
+                                    `).join('')}
+                                    
+                                    <button class="btn btn-primary mt-3 px-4 btn-book" 
+                                        onclick="openBookingModal('${product.title}', '${option.name} High quality parts', '${option.price}')">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <!-- Additional Services Section -->
+                    <div class="additional-services">
+                        <h3 class="text-center mb-4" style="color: var(--primary-color);">Additional Services</h3>
+                        <div class="row">
+                            <!-- Model-specific services -->
+                            ${product.additionalServices ? product.additionalServices.map(service => `
+                                <div class="col-md-6 col-lg-4 col-xl-3">
+                                    <div class="service-card">
+                                        <div class="service-title">
+                                            <i class="bi ${service.icon} service-icon"></i>
+                                            ${service.title}
+                                        </div>
+                                        <div class="service-price">${service.price}</div>
+                                       
+                                        <button class="btn btn-add-to-cart w-100" 
+                                            onclick="openBookingModal('${product.title}', '${service.title}', '${service.price}')">
+                                            Book Now
+                                        </button>
+                                    </div>
+                                </div>
+                            `).join('') : ''}
+                          
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Open booking modal with specific product details
+        function openBookingModal(device, plan, price) {
+            document.getElementById('modalDevice').textContent = device;
+            document.getElementById('modalPlan').textContent = plan;
+            document.getElementById('modalPrice').textContent = price;
+
+            // Set hidden form values
+            document.getElementById('hiddenDevice').value = device;
+            document.getElementById('hiddenPlan').value = plan;
+            document.getElementById('hiddenPrice').value = price;
+
+            const modal = document.getElementById('bookingModal');
+            modal.style.display = 'block';
+
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').min = today;
+        }
+
+        // Close booking modal
+        function closeBookingModal() {
+            document.getElementById('bookingModal').style.display = 'none';
+        }
+
+        // Handle booking form submission
+        function handleBookingSubmit(event) {
+            event.preventDefault();
+
+            // Show confirmation
+            const plan = document.getElementById('modalPlan').textContent;
+            const price = document.getElementById('modalPrice').textContent;
+            showBookingAlert(plan, price);
+
+            // Submit the form
+            event.target.submit();
+
+            // Close modal and reset form
+            closeBookingModal();
+            document.getElementById('bookingForm').reset();
+        }
+
+        // Show booking confirmation alert
+        function showBookingAlert(planTitle, price) {
+            const alertBox = document.createElement('div');
+            alertBox.style.position = 'fixed';
+            alertBox.style.top = '50%';
+            alertBox.style.left = '50%';
+            alertBox.style.transform = 'translate(-50%, -50%)';
+            alertBox.style.backgroundColor = 'white';
+            alertBox.style.padding = '30px';
+            alertBox.style.borderRadius = '10px';
+            alertBox.style.boxShadow = '0 5px 25px rgba(255, 19, 139, 0.3)';
+            alertBox.style.zIndex = '1000';
+            alertBox.style.textAlign = 'center';
+            alertBox.style.maxWidth = '400px';
+            alertBox.style.width = '90%';
+
+            alertBox.innerHTML = `
+                <h4 style="color: var(--primary-color); margin-bottom: 20px;">Booking Confirmation</h4>
+                <p>You've selected the <strong>${planTitle}</strong> plan for ${price}.</p>
+                <p style="margin-bottom: 25px;">Our team will contact you shortly to confirm your appointment.</p>
+                <button id="closeAlert" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); 
+                    color: white; border: none; padding: 10px 25px; border-radius: 5px; 
+                    cursor: pointer; font-weight: 600;">Continue</button>
+            `;
+
+            document.body.appendChild(alertBox);
+
+            document.getElementById('closeAlert').addEventListener('click', function () {
+                document.body.removeChild(alertBox);
+            });
+        }
+
+        // Animate cards on scroll
+        function animateCards() {
+            const cards = document.querySelectorAll('.iphone-card');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+
+            const animateOnScroll = function () {
+                cards.forEach(card => {
+                    const cardPosition = card.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.3;
+
+                    if (cardPosition < screenPosition) {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }
+                });
+            };
+
+            animateOnScroll();
+            window.addEventListener('scroll', animateOnScroll);
+        }
+
+        // Handle page load and navigation
+        function handleNavigation() {
+            const hash = window.location.hash.substring(1);
+
+            if (hash && iphones[hash]) {
+                showProductDetail(hash);
+            } else {
+                showHomePage();
+            }
+        }
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function () {
+            handleNavigation();
+
+            // Set up modal event listeners
+            document.querySelector('.close-modal').addEventListener('click', closeBookingModal);
+            document.getElementById('bookingForm').addEventListener('submit', handleBookingSubmit);
+
+            // Close modal when clicking outside
+            window.addEventListener('click', function (event) {
+                const modal = document.getElementById('bookingModal');
+                if (event.target === modal) {
+                    closeBookingModal();
+                }
+            });
+        });
+        window.addEventListener('popstate', handleNavigation);
+    </script>
+    <!-- whatsApp Widget JS -->
+    <script src="/js/load-widget.js"></script>
+</body>
+
+</html>

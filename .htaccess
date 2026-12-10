@@ -1,0 +1,43 @@
+# Redirect only explicit requests for legacy URLs, including directory indexes.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s])
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+[^?\s]+/index\.html(?:[?\s])
+RewriteRule ^(repair|booking|contactus|storelocation|MacBooks|gamingconsole|google|honor|huawei|ipad|iphones|laptops|mobilebrands|motorola|nokia|offers|oneplus|oppo|pccomputer|preowndedphone|pricing|samsung|samsungtab|sellbuy|speaker|team|warranty|watch|xiaomi)/index\.html$ /$1/ [R=301,L]
+RewriteRule ^repair\.html$ /repair/ [R=301,L]
+RewriteRule ^booking\.html$ /booking/ [R=301,L]
+RewriteRule ^contactus\.html$ /contactus/ [R=301,L]
+RewriteRule ^storelocation\.html$ /storelocation/ [R=301,L]
+RewriteRule ^MacBooks\.html$ /MacBooks/ [R=301,L]
+RewriteRule ^gamingconsole\.html$ /gamingconsole/ [R=301,L]
+RewriteRule ^google\.html$ /google/ [R=301,L]
+RewriteRule ^honor\.html$ /honor/ [R=301,L]
+RewriteRule ^huawei\.html$ /huawei/ [R=301,L]
+RewriteRule ^ipad\.html$ /ipad/ [R=301,L]
+RewriteRule ^iphones\.html$ /iphones/ [R=301,L]
+RewriteRule ^laptops\.html$ /laptops/ [R=301,L]
+RewriteRule ^mobilebrands\.html$ /mobilebrands/ [R=301,L]
+RewriteRule ^motorola\.html$ /motorola/ [R=301,L]
+RewriteRule ^nokia\.html$ /nokia/ [R=301,L]
+RewriteRule ^offers\.html$ /offers/ [R=301,L]
+RewriteRule ^oneplus\.html$ /oneplus/ [R=301,L]
+RewriteRule ^oppo\.html$ /oppo/ [R=301,L]
+RewriteRule ^pccomputer\.html$ /pccomputer/ [R=301,L]
+RewriteRule ^preowndedphone\.html$ /preowndedphone/ [R=301,L]
+RewriteRule ^pricing\.html$ /pricing/ [R=301,L]
+RewriteRule ^samsung\.html$ /samsung/ [R=301,L]
+RewriteRule ^samsungtab\.html$ /samsungtab/ [R=301,L]
+RewriteRule ^sellbuy\.html$ /sellbuy/ [R=301,L]
+RewriteRule ^speaker\.html$ /speaker/ [R=301,L]
+RewriteRule ^team\.html$ /team/ [R=301,L]
+RewriteRule ^warranty\.html$ /warranty/ [R=301,L]
+RewriteRule ^watch\.html$ /watch/ [R=301,L]
+RewriteRule ^xiaomi\.html$ /xiaomi/ [R=301,L]
+RewriteRule ^brands\.html$ /mobilebrands/ [R=301,L]
+RewriteRule ^sellyourdevice\.html$ /sellbuy/ [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>

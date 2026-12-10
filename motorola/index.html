@@ -1,0 +1,4302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorola Phone Repairs | Smart Tech</title>
+    <meta name="description" content="Find repair options for Motorola phones at Smart Tech. Choose your Motorola model to see available services and book a repair.">
+    <link rel="canonical" href="https://techsmartrepair.co.uk/motorola/">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="/css/style.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #FF138B;
+            /* Bright pink */
+            --secondary-color: #c10f6b;
+            /* Darker pink */
+            --light-pink: #ffebf6;
+            /* Light pink background */
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        .iphone-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 5rem 0 4rem;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iphone-header::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        .iphone-header::after {
+            content: "";
+            position: absolute;
+            bottom: -80px;
+            left: -30px;
+            width: 250px;
+            height: 250px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        /* Product Card Styles */
+        .iphone-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            margin-bottom: 2rem;
+            overflow: hidden;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .iphone-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 19, 139, 0.15);
+        }
+
+        .iphone-img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            padding: 1rem;
+            background-color: var(--light-color);
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #e0127d, #a00d5a);
+        }
+
+        /* Repair Detail Page Styles */
+        .repair-section {
+            background-color: #fff;
+            padding: 40px 0;
+            border-radius: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .repair-header {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .repair-header h2 {
+            color: #333;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .repair-header h3 {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .repair-card {
+            background: var(--light-pink);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+            margin-top: 10px;
+        }
+
+        .repair-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 19, 139, 0.15);
+        }
+
+        .repair-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        .repair-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .spec-item {
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            text-align: center;
+            border-bottom: 1px solid var(--primary-color);
+        }
+
+        .spec-value {
+            color: #333;
+            font-weight: 500;
+        }
+
+        .highlight-card {
+            border: 2px solid var(--secondary-color);
+            position: relative;
+            background-color: var(--light-pink);
+        }
+
+        .highlight-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            box-shadow: 0 2px 8px rgba(255, 19, 139, 0.3);
+        }
+
+        /* Back Button */
+        .back-btn {
+            margin-bottom: 30px;
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Additional Services Styles */
+        .additional-services {
+            margin-top: 50px;
+            padding: 30px 0;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 19, 139, 0.1);
+        }
+
+        .service-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .service-price {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .service-icon {
+            margin-right: 10px;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .btn-add-to-cart {
+            background: #c10f6b;
+            color: white;
+            border: 1px solid var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-add-to-cart:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Booking Modal Styles */
+        .booking-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1050;
+            overflow-y: auto;
+        }
+
+        .booking-modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(255, 19, 139, 0.3);
+            max-width: 600px;
+            width: 90%;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .modal-header {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .form-control {
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            padding: 10px 15px;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.25rem rgba(255, 19, 139, 0.25);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #e0127d, #a00d5a);
+            transform: translateY(-2px);
+        }
+
+        .booking-summary {
+            background-color: var(--light-pink);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .summary-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .summary-item {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .summary-label {
+            font-weight: 600;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .iphone-header {
+                padding: 4rem 0 3rem;
+            }
+
+            .iphone-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .iphone-img {
+                height: 150px;
+            }
+
+            .repair-card {
+                margin-bottom: 10px;
+            }
+
+            .booking-modal-content {
+                margin: 10% auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar placeholder -->
+    <div id="navbar-container"></div>
+
+    <!-- Main Content Area -->
+    <div id="main-content" class="container">
+        <!-- Content will be dynamically loaded here -->
+    </div>
+
+    <!-- Footer placeholder -->
+    <div id="footer-container"></div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="booking-modal">
+        <div class="booking-modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-header">
+                <h3 class="modal-title">Book Your Repair</h3>
+            </div>
+            <div class="booking-summary">
+                <h5 class="summary-title">Repair Summary</h5>
+                <div class="summary-item">
+                    <span class="summary-label">Device:</span>
+                    <span id="modalDevice">iPhone 15 Pro Max</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Repair Plan:</span>
+                    <span id="modalPlan">Battery Replacement Screen Replacement</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Price:</span>
+                    <span id="modalPrice">£279.00</span>
+                </div>
+            </div>
+            <form id="bookingForm" action="https://formsubmit.co/smarttechchislehurst@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Motorola Repair Booking">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="#">
+                <div class="row g-2">
+                    <div class="col-md-6">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col-md-6">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="date" class="form-label">Appointment Date & Time</label>
+                            <input type="datetime-local" class="form-control" id="date" name="date" required>
+                        </div>
+
+                        <div class="">
+                            <label for="time" class="form-label">Preferred Store</label>
+                            <select class="form-control" id="time" name="time" required>
+                                <option value="" class="fw-bold">SELECT A STORE</option>
+                                <option value="46 Sidcup High Street, DA14 6EH">46 Sidcup High Street, DA14 6EH</option>
+                                <option value="158 Eltham High Street, SE9 1BJ">158 Eltham High Street, SE9 1BJ</option>
+                                <option value="21 Park, Road BR7 5AY">21 Park, Road BR7 5AY</option>
+                                <option value="96A Broadway, Bexleyheath DA6 7DE">96A Broadway, Bexleyheath DA6 7DE
+                                </option>
+                                <option value="11 Swanley high street BR8 8AE">11 Swanley high street BR8 8AE
+                                </option>
+                                <option value="4, Rice Parade, Fairway, Petts Wood, Orpington BR5 1EQ">4, Rice Parade, Fairway,
+                                    Petts Wood, Orpington BR5 1EQ </option>
+                                <option value="407 footscrey road new Eltham SE9 3UL">407 footscrey road new
+                                    Eltham SE9 3UL</option>
+                                <option value="40 bexley village DA5 1AH">40 bexley village DA5
+                                    1AH</option>
+                                <option value="44 Bellegrove Rd, Welling DA16 3PY">44 Bellegrove Rd, Welling DA16 3PY</option>
+                            </select>
+                        </div>
+                    
+                        <input type="hidden" id="hiddenDevice" name="device">
+                        <input type="hidden" id="hiddenPlan" name="plan">
+                        <input type="hidden" id="hiddenPrice" name="price">
+                        <button type="submit" class="submit-btn">Book Now</button>
+            </form>
+        </div>
+    </div>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/js/script.js"></script>
+
+    <!-- Main Application Script -->
+    <script>
+        // iPhone product data with 24 models and 3 repair options for each
+        const iphones = {
+            'moto-g34': {
+                title: 'Moto G34',
+                image: 'https://m.media-amazon.com/images/I/61H10YOG9zL._AC_SY300_SX300_QL70_FMwebp_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+
+                ]
+            },
+
+            'moto-g62': {
+                title: 'Moto G62',
+                image: '',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g04': {
+                title: 'Moto G04',
+                image: 'https://m.media-amazon.com/images/I/619ixmhhhaL._AC_UY327_FMwebp_QL65_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£35',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g84': {
+                title: 'Moto G84',
+                image: 'https://m.media-amazon.com/images/I/71-5T7v0DpL._AC_SX679_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-g-5g-2024': {
+                title: 'Moto G 5G 2024',
+                image: 'https://m.media-amazon.com/images/I/61TTdTnaEeL._AC_SL1500_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g-5g-2023': {
+                title: 'Moto G 5G 2023',
+                image: 'https://m.media-amazon.com/images/I/61xk4XNRktL._AC_UY327_FMwebp_QL65_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g54': {
+                title: 'Moto G54',
+                image: 'https://m.media-amazon.com/images/I/81wrag24XBL._AC_UY327_FMwebp_QL65_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£35.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-e20': {
+                title: 'Moto e20',
+                image: 'https://m.media-amazon.com/images/I/61xk4XNRktL._AC_SL1500_.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£35.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-e30': {
+                title: 'Moto E30',
+                image: 'data:image/webp;base64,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',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-e40': {
+                title: 'Moto E40',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB44Yj2gds-wpXaTsrFczXkzi6CYfxarci7TBDEQg4lA&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g7': {
+                title: 'Moto G7',
+                image: 'https://www.gizmochina.com/wp-content/uploads/2019/01/Motorola-Moto-G7-Plus-600x456.jpg?x77172',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g7-plus': {
+                title: 'Moto G7 plus',
+                image: 'https://high.com.pk/wp-content/uploads/2023/03/Motorola-G7-Plus-4GB-64GB-01.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g8': {
+                title: 'Moto G8',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6J42USRaWc4jT2R2oxEhvSE2t-bVv2FlEIeHnf0d6vmLPFLPVHUfObba&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g8-play': {
+                title: 'Moto G8 play',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUlq5ERhc-6qS3CuFqKRtys0jcr-k7s45uQQPMp4NcUw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g8-plus': {
+                title: 'Moto G8 plus',
+                image: 'https://d32n7g8aqsy2ib.cloudfront.net/images/inventoryImages/KE8CeVaqwp60GZSv1688726166677.webp',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g8-power': {
+                title: 'Moto G8 power',
+                image: 'https://techbazaar.pk/_next/image?url=https%3A%2F%2Fd32n7g8aqsy2ib.cloudfront.net%2Fimages%2FinventoryImages%2F02AmiXO0YS6dep3L1688644421568.webp&w=1920&q=75',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-g9': {
+                title: 'Moto g9',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC7B9igF3GN5iT0nE1zCwcf4FSXnUskkSQENxr2BI2sw&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g9-play': {
+                title: 'Moto G9 play',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeFIWwy4AL5O6dtZYo2TosEv_NFgXWvUwIb5S49UloTA&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g9-plus': {
+                title: 'Moto G9 plus',
+                image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC7B9igF3GN5iT0nE1zCwcf4FSXnUskkSQENxr2BI2sw&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g9-power': {
+                title: 'Moto G9 power',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQYReQJ8neFO3cCslXxkwvrgh0-YrO2-hDEfOrJOpMFg&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-c': {
+                title: 'Moto c',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG5G1X-pK0A9LbZFFxzJzMmSOgtbAsCr6mXn9z8g-dqQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£45.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-e5': {
+                title: 'Moto E5',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNoLhRibIBfUJ6nXFzeJHUFgkPiGE3_-7Ice0j1jzbRw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-e5-play': {
+                title: 'Moto E5 play',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKGSIjjgu2hWHBpa16c9lFvMgYeZhZmmAVKQTi6v2dfQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-e5go': {
+                title: 'Moto E5go',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNoLhRibIBfUJ6nXFzeJHUFgkPiGE3_-7Ice0j1jzbRw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-e6': {
+                title: 'Moto E6',
+                image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4wCA54w_K7eZ2fNiYYttGN3nct7KSBEm7GPfek4jpRQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£50.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-e6-plus': {
+                title: 'Moto E6 plus',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_rPrv2rl9URNixo3kp8sP0x2qVUl5kTWIcaZtoWHKYw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-e6s': {
+                title: 'Moto E6s',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsNbGy8Qiv2UGER3lELRWouZuK59vGBP6FtqUXjhoUSw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-e7': {
+                title: 'Moto E7',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjrYGECFSrAWzxHIPqxwKr0R2H-WhKjnFdBhVcg2cSRQ&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-e7-plus': {
+                title: 'Moto E7 plus',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvDmM7WaetjOIqMd_2z7Mk2Z4JY57aiOULiwLlDn9X2w&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-e7i': {
+                title: 'Moto E7i',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzufpcG5lpq15gmAClUl453SjQU4DMJCb3dBOfRZ_xuw&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g10': {
+                title: 'Moto G10',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkvSEAqa3v_BWBEK4Ip6NYcIfGEyB1AvMGNA3mZvHNOA&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g100': {
+                title: 'Moto g100',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Ta9BHW4Vm48Wt2IJJzg7IAGg95iUm2y_poWyOiRayA&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£65',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g30': {
+                title: 'Moto G30',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNg5w1R5MD2wVRuHRqnp4OSVQfKPpsrt8cWF6361tGjg&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-g31': {
+                title: 'Moto G31',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAToePnaUf9n7mnLLv5dwikyk3miYdOxahVUq9qI4_0g&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-g50': {
+                title: 'Moto G50',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwHVo0ZGWjQGqqxQu7k0vfP2EXyz1e5m1tyLBqdRzTrg&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                   
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g6-play': {
+                title: 'Moto G6 play',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4eHzJvnt1wruFcxdYTWfEkj0xAkrhP2nYhu0jXHKew&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g7-play': {
+                title: 'Moto G7 play',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSncBebEbf_IDFj5VIgCe0XNMeYDJbj8d0u62nlJX3G1g&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£55.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-e13': {
+                title: 'Moto E13',
+                image: 'data:image/jpeg;base64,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',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-e22': {
+                title: 'Moto E22',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNOSUj6QT4JQT4BP1tALCySAjlcjdWDvTckv0KM3XEw&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                  
+                ]
+            },
+
+            'moto-g32': {
+                title: 'Moto G32',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7snSJGWkhydNdjmoSw60OAl3oIKgIGyzfhVXA3H2IOA&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g42': {
+                title: 'Moto G42',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sjlzTWhVvktb7rvr3a5P0gvaW0gQcdzkri_-9np4Dg&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                     
+                     {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                        },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+
+            'moto-g52': {
+                title: 'Moto G52',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4GzfXbSfWEXDJYGnXcTEKb2unPRjEWHRmzSkZxJ6QrA&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£--',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+
+            'moto-g53': {
+                title: 'Moto G53',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy-T62ex4HL84MXhCNnvQWnXVSpdsb6GQ0dii_HwGKnw&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£65.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g200': {
+                title: 'Moto G200',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-8_nP6qzxQF-9fBfzTthnDK05fqlSI0UXXhMoK79lZQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£65.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g70': {
+                title: 'Moto G70',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnkhJ7WYv4qdfF4UGA-DcVRJtweTOkVp67r8rILinlgg&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£65.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            
+            'moto-g62': {
+                title: 'Moto G62',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSDmS02FwLralr_RSXQl1rKlqLYZsg3pLjefR4HMB1WQ&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g22': {
+                title: 'Moto G22',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSDmS02FwLralr_RSXQl1rKlqLYZsg3pLjefR4HMB1WQ&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g5-plus': {
+                title: 'Moto G5 PLUS',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUCc71-rXq3wVu-t8v7FQ73hzyV1s3uC69gvFmGXkKuw&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g5g': {
+                title: 'Moto G5G',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSatYNzlEQj5_AA6gwDodRIPNChCpxkuPOvUHVn5UNWug&s',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g8-power': {
+                title: 'Moto G8 POWER',
+                image: 'https://nadia.apnadeveloper.com/wp-content/uploads/2023/08/Moto-G50.jpg',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-e14': {
+                title: 'Moto E14',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe2KdTedJlllbBB-vtaK2_kXsnb6M1BRSKMvPu1j6F4g&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            },
+            'moto-g25': {
+                title: 'Moto G25',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8cZmvf6KJRfmXDn5uhUsNMRTIpzfM7LNPYLIWmFsm7A&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£60.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£30',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£--',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                    
+                ]
+            },
+            'moto-g35': {
+                title: 'Moto G35',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTITuUAjL1vXkvQ5OP-8qz4D65irmPYjfps4x_5lIMwIQ&s=10',
+                options: [
+                    {
+                        name: 'Charging Port',
+                        price: '£30.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Battery Replacement',
+                        price: '£30.00',
+                        specs: {
+                           'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    },
+                    {
+                        name: 'Genuine Screen',
+                        price: '£70.00',
+                        specs: {
+                            'Quality': 'High-grade',
+                            'Warranty': '1 Year Warranty',
+                            'Repair Time': 'Repair in 30 Minutes',
+                        }
+                    }
+                ],
+                additionalServices: [
+                    
+                    {
+                        title: 'Audio',
+                        price: '£35',
+                        icon: 'bi-speaker'
+                    },
+                    {
+                        title: 'Cameras',
+                        price: '£45',
+                        icon: 'bi-camera'
+                    },
+                    {
+                        title: 'Camera Lens',
+                        price: '£20',
+                        icon: 'bi-camera2'
+                    },
+                    {
+                        title: 'Liquid Diagnostics',
+                        price: '£30',
+                        icon: 'bi-droplet'
+                    },
+                    {
+                        title: 'Back Glass Replacement',
+                        price: '£30',
+                        icon: 'bi-phone'
+                    },
+                    {
+                        title: 'Data Recovery',
+                        price: '£--',
+                        icon: 'bi-hdd'
+                    },
+                   
+                ]
+            }
+
+        };
+
+
+        // Show homepage with all iPhones
+        function showHomePage() {
+            document.title = "Motorola Repairs | Smart Tech";
+            // window.history.pushState({}, '', '/');
+
+            const mainContent = document.getElementById('main-content');
+            mainContent.innerHTML = `
+                <!-- Header -->
+                <header class="iphone-header text-center">
+                    <div class="container position-relative">
+                        <h1 class="display-4 fw-bold mb-3">Motorola Repairs</h1>
+                        <p class="lead mb-0">Expert repairs for all motorola models</p>
+                    </div>
+                </header>
+
+                <!-- Product Grid -->
+                <main class="container mb-5">
+                    <div class="row">
+                        ${Object.entries(iphones).map(([id, product]) => `
+                            <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+                                <div class="iphone-card h-100">
+                                    <img loading="lazy" decoding="async" src="${product.image}" class="iphone-img" alt="${product.title}">
+                                    <div class="card-body text-center">
+                                        <h3 class="h5 mb-3">${product.title}</h3>
+                                        <div class="d-grid">
+                                            <button class="btn btn-primary" onclick="showProductDetail('${id}')">View Options</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </main>
+            `;
+
+            // Animate cards on scroll
+            animateCards();
+        }
+
+        // Show product detail page
+        function showProductDetail(productId) {
+            const product = iphones[productId];
+            if (!product) return;
+
+            document.title = `${product.title} Repairs | Smart Tech`;
+            window.history.pushState({}, '', `#${productId}`);
+
+            const mainContent = document.getElementById('main-content');
+            mainContent.innerHTML = `
+                <button class="back-btn" onclick="showHomePage()">
+                    <i class="fas fa-arrow-left me-2"></i>Back to All iPhones
+                </button>
+                
+                <div class="repair-section">
+                    <div class="repair-header">
+                       
+                          <h3 class="fw-bold">${product.title}</h3>
+                          <h3>Repairing Details</h3>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <!-- Specifications Column -->
+                       
+                        
+                        <!-- Product Options -->
+                        ${product.options.map((option, index) => `
+                            <div class="col-md-4">
+                                <div class="repair-card ${index === 2 ? 'highlight-card' : ''}" 
+                                    style="background-color: ${index === 2 ? 'var(--light-pink)' : '#ffffff'};">
+                                    ${index === 2 ? '<div class="highlight-badge">Popular</div>' : ''}
+                                    <div class="repair-title">${option.name}</div>
+                                    <div class="repair-price">${option.price}</div>
+                                    
+                                    ${Object.values(option.specs).map(value => `
+                                        <div class="spec-item">
+                                            <div class="spec-value">${value}</div>
+                                        </div>
+                                    `).join('')}
+                                    
+                                    <button class="btn btn-primary mt-3 px-4 btn-book" 
+                                        onclick="openBookingModal('${product.title}', '${option.name} Screen Replacement', '${option.price}')">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <!-- Additional Services Section -->
+                    <div class="additional-services">
+                        <h3 class="text-center mb-4" style="color: var(--primary-color);">Additional Services</h3>
+                        <div class="row">
+                            <!-- Model-specific services -->
+                            ${product.additionalServices ? product.additionalServices.map(service => `
+                                <div class="col-md-6 col-lg-4 col-xl-3">
+                                    <div class="service-card">
+                                        <div class="service-title">
+                                            <i class="bi ${service.icon} service-icon"></i>
+                                            ${service.title}
+                                        </div>
+                                        <div class="service-price">${service.price}</div>
+                                       
+                                        <button class="btn btn-add-to-cart w-100" 
+                                            onclick="openBookingModal('${product.title}', '${service.title}', '${service.price}')">
+                                            Book Now
+                                        </button>
+                                    </div>
+                                </div>
+                            `).join('') : ''}
+                          
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Open booking modal with specific product details
+        function openBookingModal(device, plan, price) {
+            document.getElementById('modalDevice').textContent = device;
+            document.getElementById('modalPlan').textContent = plan;
+            document.getElementById('modalPrice').textContent = price;
+
+            // Set hidden form values
+            document.getElementById('hiddenDevice').value = device;
+            document.getElementById('hiddenPlan').value = plan;
+            document.getElementById('hiddenPrice').value = price;
+
+            const modal = document.getElementById('bookingModal');
+            modal.style.display = 'block';
+
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').min = today;
+        }
+
+        // Close booking modal
+        function closeBookingModal() {
+            document.getElementById('bookingModal').style.display = 'none';
+        }
+
+        // Handle booking form submission
+        function handleBookingSubmit(event) {
+            event.preventDefault();
+
+            // Show confirmation
+            const plan = document.getElementById('modalPlan').textContent;
+            const price = document.getElementById('modalPrice').textContent;
+            showBookingAlert(plan, price);
+
+            // Submit the form
+            event.target.submit();
+
+            // Close modal and reset form
+            closeBookingModal();
+            document.getElementById('bookingForm').reset();
+        }
+
+        // Show booking confirmation alert
+        function showBookingAlert(planTitle, price) {
+            const alertBox = document.createElement('div');
+            alertBox.style.position = 'fixed';
+            alertBox.style.top = '50%';
+            alertBox.style.left = '50%';
+            alertBox.style.transform = 'translate(-50%, -50%)';
+            alertBox.style.backgroundColor = 'white';
+            alertBox.style.padding = '30px';
+            alertBox.style.borderRadius = '10px';
+            alertBox.style.boxShadow = '0 5px 25px rgba(255, 19, 139, 0.3)';
+            alertBox.style.zIndex = '1000';
+            alertBox.style.textAlign = 'center';
+            alertBox.style.maxWidth = '400px';
+            alertBox.style.width = '90%';
+
+            alertBox.innerHTML = `
+                <h4 style="color: var(--primary-color); margin-bottom: 20px;">Booking Confirmation</h4>
+                <p>You've selected the <strong>${planTitle}</strong> plan for ${price}.</p>
+                <p style="margin-bottom: 25px;">Our team will contact you shortly to confirm your appointment.</p>
+                <button id="closeAlert" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); 
+                    color: white; border: none; padding: 10px 25px; border-radius: 5px; 
+                    cursor: pointer; font-weight: 600;">Continue</button>
+            `;
+
+            document.body.appendChild(alertBox);
+
+            document.getElementById('closeAlert').addEventListener('click', function () {
+                document.body.removeChild(alertBox);
+            });
+        }
+
+        // Animate cards on scroll
+        function animateCards() {
+            const cards = document.querySelectorAll('.iphone-card');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+
+            const animateOnScroll = function () {
+                cards.forEach(card => {
+                    const cardPosition = card.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.3;
+
+                    if (cardPosition < screenPosition) {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }
+                });
+            };
+
+            animateOnScroll();
+            window.addEventListener('scroll', animateOnScroll);
+        }
+
+        // Handle page load and navigation
+        function handleNavigation() {
+            const hash = window.location.hash.substring(1);
+
+            if (hash && iphones[hash]) {
+                showProductDetail(hash);
+            } else {
+                showHomePage();
+            }
+        }
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function () {
+            handleNavigation();
+
+            // Set up modal event listeners
+            document.querySelector('.close-modal').addEventListener('click', closeBookingModal);
+            document.getElementById('bookingForm').addEventListener('submit', handleBookingSubmit);
+
+            // Close modal when clicking outside
+            window.addEventListener('click', function (event) {
+                const modal = document.getElementById('bookingModal');
+                if (event.target === modal) {
+                    closeBookingModal();
+                }
+            });
+        });
+        window.addEventListener('popstate', handleNavigation);
+    </script>
+    <!-- whatsApp Widget JS -->
+    <script src="/js/load-widget.js"></script>
+</body>
+
+</html>
